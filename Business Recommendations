@@ -1,0 +1,105 @@
+# Business Recommendations
+
+**Project:** Airbnb Data Analytics (MySQL + Power BI)
+
+## 1. Set Competitive Prices Based on Market Conditions
+
+**Finding:**
+
+Rio de Janeiro has the highest average listing price at **$184.76**, with 26,615 listings. Mexico City has the lowest average price at **$60.90**, with 20,065 listings. However, a higher average price does not necessarily mean higher demand.
+
+**Recommendation:**
+
+Hosts should consider both competition and guest activity before setting their prices. Cities with higher prices may have different market conditions and customer preferences.
+
+**Action:**
+
+Compare prices with similar properties, listing numbers, and review activity in each city before increasing or reducing prices.
+
+---
+
+## 2. Use Review Trends to Improve Pricing Decisions
+
+**Finding:**
+
+October 2019 recorded the highest monthly review count, with **84,189 reviews**. Overall, reviews increased over the years but dropped significantly in 2020, during the COVID-19 pandemic.
+
+**Recommendation:**
+
+Hosts should consider seasonal changes and external factors when planning their prices and availability. They should not depend on the same pricing strategy throughout the year.
+
+**Action:**
+
+Monitor monthly review trends and adjust prices and availability according to guest activity. Consider the impact of COVID-19 when comparing different years.
+
+---
+
+## 3. Improve Property Quality Based on Guest Feedback
+
+**Finding:**
+
+Entire-place listings generally have strong average ratings across the ten cities. However, rating performance differs between cities and property types. Some property types also have very few rated listings.
+
+**Recommendation:**
+
+Hosts should focus on guest satisfaction and use feedback to understand what needs improvement rather than relying only on average ratings.
+
+**Action:**
+
+Review guest comments regularly, identify repeated complaints, and improve cleanliness, facilities, and overall guest experience. Compare ratings alongside the number of rated listings.
+
+---
+
+## 4. Increase Guest Review Participation
+
+**Finding:**
+
+Rome has the highest percentage of listings with ratings at **75.57%**, while Istanbul has the lowest at **45.80%**. Istanbul also has a lower average rating of **91.06** compared with Rome's **93.52**.
+
+**Recommendation:**
+
+Cities with lower review coverage need more attention because limited feedback makes it harder to understand overall listing performance.
+
+**Action:**
+
+Encourage guests to leave reviews after checkout, especially in cities with lower review coverage. Hosts should also use available feedback to identify and improve service problems.
+
+---
+
+## 5. Explore New Neighbourhood Opportunities
+
+**Finding:**
+
+Listings are concentrated in certain neighbourhoods. For example, Centro Storico has **14,874 listings** in Rome, while Copacabana has **7,712 listings** in Rio de Janeiro.
+
+**Recommendation:**
+
+Hosts and investors should not focus only on popular neighbourhoods. Other areas may offer opportunities, but listing numbers alone are not enough to confirm demand.
+
+**Action:**
+
+Compare listing numbers, average prices, and guest review activity across neighbourhoods. Investigate areas with fewer listings and check their demand and accessibility before making investment decisions.
+
+---
+
+## 6. Monitor Market Changes Over Time
+
+**Finding:**
+
+Total reviews increased from **60,193 in 2010** to **816,837 in 2019**. However, the number dropped to **377,475 in 2020**, which may be related to the COVID-19 pandemic and its impact on global travel. The 2021 data only covers the first three months.
+
+**Recommendation:**
+
+Airbnb hosts and the platform should consider major external events when evaluating market performance. Comparing incomplete years with full years may lead to incorrect conclusions.
+
+**Action:**
+
+Compare yearly review trends, identify unusual changes, and consider external factors such as COVID-19. Use complete years when making annual comparisons.
+
+---
+
+## Conclusion
+
+The analysis shows that pricing, listing competition, guest activity, and property ratings are connected. Hosts should not make decisions based on one indicator alone.
+
+By comparing different factors together, they can set more competitive prices, improve guest satisfaction, and identify better market opportunities. These findings can also help Airbnb understand differences between cities and areas that may need further attention.
